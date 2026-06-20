@@ -85,6 +85,7 @@ pip install pandas
 
 | File | Description |
 |---|---|
+| `.git` | Generated output |
 | `all_urls.csv` | Generated output |
 | `url_analysis.csv` | Generated output |
 | `url_patterns.csv` | Generated output |
@@ -95,7 +96,7 @@ pip install pandas
 
 - **Lines of code**: 343
 - **Functions**: 13
-- **Output files**: 3
+- **Output files**: 4
 
 ---
 
