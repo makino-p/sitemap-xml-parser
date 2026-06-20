@@ -1,0 +1,5 @@
+domain,path_depth,common_prefix,regex_pattern,url_count
+example.com,4,products,^/products/[^/]+/[^/]+/[^/]+$,200
+example.com,5,blog,^/blog/\d+/\d+/\d+/[^/]+$,150
+example.com,2,page,^/page/\d+$,25
+example.com,1,,^//[^/]+$,5

@@ -1,0 +1,13 @@
+Category,Detail,Value,Percentage
+FRESHNESS ANALYSIS,,,
+Total Analyzed URLs,150,,
+Changefreq Distribution,weekly,52,13.7%
+Changefreq Distribution,daily,42,11.1%
+Changefreq Distribution,monthly,56,14.7%
+Average Age (days),1609.7,,
+,STRUCTURE ANALYSIS,,
+Path Depth Distribution,,,
+Path Depth,5,150,39.5%
+Path Depth,4,200,52.6%
+Path Depth,1,5,1.3%
+Path Depth,2,25,6.6%
